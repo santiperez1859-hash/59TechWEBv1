@@ -1,0 +1,15 @@
+﻿import { pathToFileURL } from "node:url";
+import { createRequire } from "node:module";
+const require = createRequire("C:/Users/LA CATALANA/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/noop.js");
+const { chromium } = require("playwright");
+const browser = await chromium.launch({ headless: true, executablePath: "C:/Program Files/Google/Chrome/Application/chrome.exe" });
+const page = await browser.newPage({ viewport: { width: 1000, height: 800 } });
+const errors = [];
+page.on("pageerror", e => errors.push(e.message));
+page.on("console", m => { if (m.type() === "error") errors.push(m.text()); });
+await page.goto(pathToFileURL("C:/Users/LA CATALANA/Documents/Codex/2026-05-05/files-mentioned-by-the-user-facturapp/abrir-con-google/index.html").href, { waitUntil: "load" });
+await page.waitForTimeout(600);
+const title = await page.locator("h1").first().textContent();
+await browser.close();
+if (errors.length) throw new Error(errors.join("\n"));
+console.log(title);

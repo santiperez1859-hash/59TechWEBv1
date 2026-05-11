@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#121111" />
+    <title>59 Tech | Diseño, tecnología e inteligencia artificial</title>
+    <meta
+      name="description"
+      content="Soluciones digitales, diseño, desarrollo web, soporte técnico e implementación de IA para negocios."
+    />
+    <meta property="og:title" content="59 Tech | Diseño, tecnología e inteligencia artificial" />
+    <meta
+      property="og:description"
+      content="Soluciones digitales, diseño, desarrollo web, soporte técnico e implementación de IA para negocios."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/assets/logo-59tech.svg" />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/config.js"></script>
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    <header class="site-header" id="site-header">
+      <a class="brand" href="/" data-route="/" aria-label="59 Tech inicio">
+        <img src="/assets/logo-59tech.svg" alt="Logo 59 Tech" class="brand-logo" />
+        <span class="brand-text">59 Tech</span>
+      </a>
+
+      <button class="icon-button menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="/" data-route="/">INICIO</a>
+        <a href="/servicios" data-route="/servicios">SERVICIOS</a>
+        <a href="/nosotros" data-route="/nosotros">NOSOTROS</a>
+      </nav>
+
+      <div class="account-wrap">
+        <button class="account-trigger" type="button" id="account-trigger" aria-label="Cuenta" aria-expanded="false">
+          <span class="account-avatar-wrap" aria-hidden="true">
+            <img class="account-avatar" id="account-avatar" alt="" hidden />
+            <span class="account-icon"></span>
+          </span>
+          <span class="account-label">Cuenta</span>
+        </button>
+        <div class="account-menu" id="account-menu" hidden>
+          <div class="account-menu-head">
+            <strong>59 Tech</strong>
+            <span id="account-menu-status">Acceso de cliente</span>
+          </div>
+          <button type="button" data-account-action="login">Ingresar</button>
+          <button type="button" data-account-action="signup">Crear cuenta</button>
+          <button type="button" data-account-action="pay">Pagar servicio</button>
+          <button type="button" data-account-action="account">Mi cuenta</button>
+          <button type="button" data-account-action="admin">Panel admin</button>
+          <button type="button" data-account-action="logout">Cerrar sesión</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="route-page route-home" data-page="home">
+        <div class="orb-journey" aria-hidden="true">
+          <canvas id="tech-orb" width="1200" height="1200"></canvas>
+          <div class="orb-fallback"></div>
+        </div>
+        <section class="hero section-shell" id="inicio">
+          <div class="hero-copy">
+            <p class="eyebrow">Diseño & Desarrollo + Tecnología + IA + Soporte</p>
+            <h1>DISEÑO, IA Y TECNOLOGÍA PARA NEGOCIOS EN CRECIMIENTO</h1>
+            <p class="hero-lead">
+              En 59 Tech creamos soluciones digitales, visuales y automatizadas para que tu negocio trabaje mejor,
+              venda mejor y se vea más profesional.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/servicios" data-route="/servicios">Ver servicios</a>
+              <a
+                class="btn btn-ghost"
+                href="https://wa.me/59892768291"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Contactar por WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-space" aria-hidden="true"></div>
+        </section>
+
+        <section class="services section-shell" id="servicios" aria-labelledby="services-title">
+          <div class="section-kicker">Servicios</div>
+          <div class="section-head">
+            <h2 id="services-title">SERVICIOS</h2>
+            <p>
+              Soluciones pensadas para marcas, comercios y emprendedores que necesitan mejorar su imagen,
+              ordenar procesos y aprovechar la tecnología de forma simple y efectiva.
+            </p>
+          </div>
+          <div class="services-grid" id="services-grid"></div>
+        </section>
+
+        <section class="about section-shell" id="nosotros" aria-labelledby="about-title">
+          <div class="section-kicker">Nosotros</div>
+          <div class="about-layout">
+            <div>
+              <h2 id="about-title">NOSOTROS</h2>
+              <p>
+                59 Tech nace con una idea clara: ayudar a negocios reales a crecer usando diseño, tecnología e
+                inteligencia artificial de una forma simple, útil y profesional.
+              </p>
+              <p>
+                No creemos en implementar herramientas porque sí. Creemos en entender cómo trabaja cada negocio,
+                detectar dónde se pierde tiempo, dónde falta orden y dónde una mejor imagen puede marcar la diferencia.
+              </p>
+              <p>
+                Por eso combinamos diseño gráfico, desarrollo web, automatización, soporte técnico e inteligencia
+                artificial para crear soluciones que no solo se vean bien, sino que funcionen y aporten valor.
+              </p>
+              <a class="btn btn-primary" href="https://wa.me/59892768291" target="_blank" rel="noreferrer">
+                Hablemos de tu proyecto
+              </a>
+            </div>
+            <div class="values-grid" id="values-grid"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="route-page pay-page" data-page="pagar" hidden>
+        <section class="page-hero section-shell">
+          <div>
+            <p class="eyebrow">Pagos 59 Tech</p>
+            <h1>Pagar servicio</h1>
+            <p>
+              Pagá por Prex o coordiná efectivo para confirmar tu servicio.
+            </p>
+          </div>
+        </section>
+
+        <section class="payment section-shell">
+          <div class="payment-intro">
+            <p>
+              Gracias por confiar en 59 Tech. El método digital disponible es Prex. Si preferís efectivo,
+              podés coordinarlo por WhatsApp antes o al momento del servicio.
+            </p>
+            <strong>Importante: el servicio se confirma una vez recibido el comprobante de pago.</strong>
+          </div>
+
+          <div class="payment-grid payment-grid-simple">
+            <article class="method-card method-featured">
+              <span class="method-label">Prex</span>
+              <h2>Pago por Prex</h2>
+              <img class="prex-qr" id="qr-prex" src="/assets/qr-prex.svg" alt="QR de pago por Prex" />
+              <dl>
+                <div><dt>Cuenta Prex</dt><dd>1107459</dd></div>
+                <div><dt>Concepto</dt><dd>Servicio 59 Tech</dd></div>
+              </dl>
+              <button class="btn btn-primary" type="button" id="copy-prex">Copiar datos de Prex</button>
+              <p class="feedback" id="copy-feedback" role="status"></p>
+            </article>
+
+            <article class="method-card">
+              <span class="method-label">Efectivo coordinado</span>
+              <h2>Pago en efectivo</h2>
+              <p>Podés coordinar el pago en efectivo por WhatsApp para acordar el momento y confirmar el servicio.</p>
+              <a
+                class="btn btn-ghost"
+                href="https://wa.me/59892768291?text=Hola%2C%20quiero%20coordinar%20el%20pago%20en%20efectivo%20de%20un%20servicio%20de%2059%20Tech."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Coordinar por WhatsApp
+              </a>
+            </article>
+          </div>
+
+          <div class="payment-bottom">
+            <div class="steps-block">
+              <h2>Cómo confirmar tu pago</h2>
+              <ol>
+                <li>Escaneá el QR de Prex o copiá los datos de pago.</li>
+                <li>Realizá el pago con concepto “Servicio 59 Tech”.</li>
+                <li>Tocá “Enviar comprobante por WhatsApp”.</li>
+                <li>Adjuntá la captura o comprobante del pago.</li>
+              </ol>
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/59892768291?text=Hola%2C%20ya%20realic%C3%A9%20el%20pago%20del%20servicio%20de%2059%20Tech.%20Te%20env%C3%ADo%20el%20comprobante."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Enviar comprobante por WhatsApp
+              </a>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="route-page auth-page" data-page="login" hidden>
+        <section class="auth-shell section-shell">
+          <div class="auth-art">
+            <img src="/assets/logo-59tech.svg" alt="Logo 59 Tech" />
+            <h1>Acceso 59 Tech</h1>
+            <p>Entrá a tu cuenta para gestionar tus accesos, consultar información básica y continuar servicios con 59 Tech.</p>
+          </div>
+          <div class="auth-panel">
+            <div class="auth-tabs" role="tablist" aria-label="Acceso">
+              <button class="auth-tab active" type="button" data-auth-tab="login">Ingresar</button>
+              <button class="auth-tab" type="button" data-auth-tab="signup">Crear cuenta</button>
+            </div>
+
+            <form id="login-form" class="auth-form" autocomplete="on">
+              <label>
+                Correo
+                <input type="email" id="login-email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                Contraseña
+                <input type="password" id="login-password" name="password" required autocomplete="current-password" />
+              </label>
+              <button class="btn btn-primary full" type="submit">Iniciar sesión</button>
+              <button class="link-button" type="button" id="reset-password">Recuperar contraseña</button>
+            </form>
+
+            <form id="signup-form" class="auth-form" hidden autocomplete="on">
+              <label>
+                Nombre
+                <input type="text" id="signup-name" name="name" required autocomplete="name" />
+              </label>
+              <label>
+                Correo
+                <input type="email" id="signup-email" name="email" required autocomplete="email" />
+              </label>
+              <label>
+                Contraseña
+                <input
+                  type="password"
+                  id="signup-password"
+                  name="password"
+                  required
+                  minlength="8"
+                  pattern="(?=.*[A-Z])(?=.*\d).{8,}"
+                  autocomplete="new-password"
+                />
+              </label>
+              <p class="form-hint">Mínimo 8 caracteres, una mayúscula y un número.</p>
+              <button class="btn btn-primary full" type="submit">Crear cuenta</button>
+            </form>
+
+            <p class="auth-status" id="auth-status" role="status"></p>
+          </div>
+        </section>
+      </section>
+
+      <section class="route-page account-page" data-page="cuenta" hidden>
+        <section class="section-shell account-shell">
+          <div class="section-head">
+            <p class="section-kicker">Cuenta</p>
+            <h1>Tu espacio 59 Tech</h1>
+            <p>Gestioná tus datos, seguridad y accesos rápidos desde un espacio privado.</p>
+          </div>
+          <div id="account-content"></div>
+        </section>
+      </section>
+
+      <section class="route-page admin-page" data-page="admin" hidden>
+        <div class="admin-layout">
+          <aside class="admin-sidebar">
+            <a class="admin-brand" href="/" data-route="/">
+              <img src="/assets/logo-59tech.svg" alt="Logo 59 Tech" />
+              <span>59 Tech Admin</span>
+            </a>
+            <nav class="admin-nav" aria-label="Panel admin">
+              <button type="button" data-admin-tab="dashboard" class="active">Dashboard</button>
+              <button type="button" data-admin-tab="facturapp">Facturación</button>
+              <button type="button" data-admin-tab="settings">Configuración</button>
+            </nav>
+            <button class="btn btn-ghost full" type="button" id="logout-btn">Cerrar sesión</button>
+          </aside>
+
+          <section class="admin-main">
+            <div class="admin-topbar">
+              <div>
+                <p class="section-kicker">Organización interna</p>
+                <h1 id="admin-title">Dashboard</h1>
+              </div>
+              <div class="session-pill" id="session-pill">Sesión</div>
+            </div>
+            <div class="admin-tab" data-admin-panel="dashboard" id="admin-dashboard"></div>
+            <div class="admin-tab" data-admin-panel="facturapp" id="admin-facturapp" hidden></div>
+            <div class="admin-tab" data-admin-panel="settings" id="admin-settings" hidden></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <img src="/assets/logo-59tech.svg" alt="Logo 59 Tech" />
+        <strong>59 Tech</strong>
+        <p>Diseño, tecnología e inteligencia artificial para negocios que quieren trabajar mejor.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="/" data-route="/">Inicio</a>
+        <a href="/servicios" data-route="/servicios">Servicios</a>
+        <a href="/nosotros" data-route="/nosotros">Nosotros</a>
+      </nav>
+      <address>
+        Contacto privado por WhatsApp<br />
+        <a href="https://wa.me/59892768291" target="_blank" rel="noreferrer">Abrir chat de 59 Tech</a><br />
+        <a href="https://www.instagram.com/59tech.uy" target="_blank" rel="noreferrer">Instagram 59 Tech</a>
+      </address>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      id="whatsapp-float"
+      href="https://wa.me/59892768291"
+      target="_blank"
+      rel="noreferrer"
+      aria-label="Contactar por WhatsApp"
+    >
+      WA
+    </a>
+    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
+    <div id="print-root" class="print-root" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  </body>
+</html>
